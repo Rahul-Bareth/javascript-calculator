@@ -1,0 +1,212 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(135deg, #087c32, #003d1d);
+}
+
+
+ .container {
+  width: 280px;
+  height: 540px;
+  padding: 22px;
+  background-color: #111414;
+  border-radius: 30px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+}
+
+
+.display {
+  height: 230px;
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  padding-bottom: 25px;
+  color: #ffffff;
+  font-size: 38px;
+  font-weight: bold;
+}
+
+
+.display.error {
+    font-size: 22px;
+}
+
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(5, 48px);
+  gap: 12px;
+} 
+
+
+.buttons button {
+  border: none;
+  border-radius: 13px;
+  background-color: #292c2e;
+  color: #00a653;
+  font-size: 22px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.buttons button:hover {
+  background-color: #383c3e;
+}
+
+
+.buttons button:nth-child(1) {
+  font-size: 0;
+}
+
+
+.buttons button:nth-child(1)::after {
+  content: "C";
+  font-size: 22px;
+  color: #bfc2c4;
+}
+
+
+.buttons button:nth-child(2) {
+    color: #bfc2c4;
+}
+
+
+
+.buttons button:nth-child(4),
+.buttons button:nth-child(8),
+.buttons button:nth-child(12),
+.buttons button:nth-child(16),
+.buttons button:nth-child(19) {
+   background-color: #008b3d;
+    color: #ffffff;
+}
+
+
+.buttons button:nth-child(4):hover,
+.buttons button:nth-child(8):hover,
+.buttons button:nth-child(12):hover,
+.buttons button:nth-child(16):hover,
+.buttons button:nth-child(19):hover  {
+  background-color: #00a64b;
+  color: #ffffff;
+}
+
+
+
+/* first row */
+.buttons button:nth-child(1) {
+    grid-row: 1;
+    grid-column: 1;
+}
+
+.buttons button:nth-child(2) {
+    grid-row: 1;
+    grid-column: 2;
+}
+
+.buttons button:nth-child(3) {
+    grid-row: 1;
+    grid-column: 3;
+}
+
+.buttons button:nth-child(4) {
+    grid-row: 1;
+    grid-column: 4;
+}
+
+/* second row */
+.buttons button:nth-child(5) {
+    grid-row: 2;
+    grid-column: 1;
+}
+
+.buttons button:nth-child(6) {
+    grid-row: 2;
+    grid-column: 2;
+}
+
+.buttons button:nth-child(7) {
+    grid-row: 2;
+    grid-column: 3;
+}
+
+.buttons button:nth-child(8) {
+    grid-row: 2;
+    grid-column: 4;
+}
+
+/* third row */
+.buttons button:nth-child(9) {
+    grid-row: 3;
+    grid-column: 1;
+}
+
+.buttons button:nth-child(10) {
+    grid-row: 3;
+    grid-column: 2;
+}
+
+.buttons button:nth-child(11) {
+    grid-row: 3;
+    grid-column: 3;
+}
+
+.buttons button:nth-child(12) {
+    grid-row: 3;
+    grid-column: 4;
+}
+
+/* fourth row */
+.buttons button:nth-child(13) {
+    grid-row: 4;
+    grid-column: 1;
+}
+
+.buttons button:nth-child(14) {
+    grid-row: 4;
+    grid-column: 2;
+}
+
+.buttons button:nth-child(15) {
+    grid-row: 4;
+    grid-column: 3;
+}
+
+.buttons button:nth-child(16) {
+    grid-row: 4;
+    grid-column: 4;
+}
+
+
+
+/* fifth row */
+.buttons button:nth-child(17) {
+    grid-row: 5;
+    grid-column: 2;
+}
+
+.buttons button:nth-child(18) {
+    grid-row: 5;
+    grid-column: 3;
+}
+
+.buttons button:nth-child(19) {
+    grid-row: 5;
+    grid-column: 4;
+}
